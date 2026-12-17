@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>ikyManager V6.6</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">IK</span><div><b>ikyManager</b><small>GAMING CONTROL CENTER · V6.6</small></div></div>
+    <span class="status"><i></i> DEVICE READY</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div><p class="eyebrow">WELCOME BACK</p><h1>Gaming, <span>lebih terkendali.</span></h1>
+      <p class="muted">Pusat kontrol gaming untuk perangkat Android kamu.</p></div>
+      <div class="hero-chip">V6.6 <small>PREVIEW BUILD</small></div>
+    </section>
+    <section class="stats">
+      <article><small>DEVICE</small><b>Android</b><span>Informasi demo</span></article>
+      <article><small>ACTIVE PROFILE</small><b id="activeProfile">Balanced</b><span>Profil saat ini</span></article>
+      <article><small>GAMING SESSION</small><b id="sessionTime">00:00</b><span>Timer demo</span></article>
+    </section>
+    <section class="section-head"><div><p class="eyebrow">QUICK CONTROL</p><h2>Profil Gaming</h2></div><span class="muted">Pilih mode</span></section>
+    <section class="profiles">
+      <button class="profile selected" data-profile="Balanced"><b>◈ Balanced</b><small>Seimbang untuk harian</small></button>
+      <button class="profile" data-profile="Performance"><b>⚡ Performance</b><small>Prioritas performa</small></button>
+      <button class="profile" data-profile="Battery Saver"><b>♧ Battery Saver</b><small>Hemat daya</small></button>
+      <button class="profile" data-profile="Extreme"><b>✦ Extreme</b><small>Mode intensif (demo)</small></button>
+    </section>
+    <section class="section-head"><div><p class="eyebrow">GAME CENTER</p><h2>Game Lobby</h2></div><button id="addGame" class="outline">＋ Tambah game</button></section>
+    <section id="games" class="games">
+      <article class="game-card"><div class="game-icon">FF</div><div><b>Free Fire</b><small>Game favorit</small></div><button class="launch">Buka</button></article>
+      <article class="game-card"><div class="game-icon blue">PUBG</div><div><b>PUBG Mobile</b><small>Game tersimpan</small></div><button class="launch">Buka</button></article>
+    </section>
+    <section class="section-head"><div><p class="eyebrow">TOOLS & LABS</p><h2>Game-Labs</h2></div></section>
+    <section class="tools">
+      <article><span>⌖</span><b>Crosshair</b><small>Pratinjau bidik layar</small><button class="tool-toggle" data-tool="Crosshair">Aktifkan</button></article>
+      <article><span>⌁</span><b>Macro Mode</b><small>Panel konfigurasi demo</small><button class="tool-toggle" data-tool="Macro Mode">Buka</button></article>
+      <article><span>◉</span><b>FPS Monitor</b><small>Monitor visual (demo)</small><button class="tool-toggle" data-tool="FPS Monitor">Aktifkan</button></article>
+      <article><span>⌗</span><b>Ping Monitor</b><small>Status jaringan demo</small><button class="tool-toggle" data-tool="Ping Monitor">Aktifkan</button></article>
+      <article><span>▣</span><b>Game Recorder</b><small>Shortcut perekam Android</small><button class="tool-toggle" data-tool="Game Recorder">Buka</button></article>
+      <article><span>❄</span><b>Thermal Control</b><small>Pantau suhu secara manual</small><button class="tool-toggle" data-tool="Thermal Control">Buka</button></article>
+      <article><span>◫</span><b>Floating Sidebar</b><small>Konsep panel mengambang</small><button class="tool-toggle" data-tool="Floating Sidebar">Pratinjau</button></article>
+      <article><span>▤</span><b>Benchmark</b><small>Halaman hasil pengujian</small><button class="tool-toggle" data-tool="Benchmark">Mulai</button></article>
+      <article><span>◌</span><b>Gaming Statistics</b><small>Statistik sesi demo</small><button class="tool-toggle" data-tool="Gaming Statistics">Lihat</button></article>
+      <article><span>▦</span><b>App Freeze</b><small>Perlu izin sistem yang sesuai</small><button class="tool-toggle" data-tool="App Freeze">Info</button></article>
+      <article><span>☷</span><b>Touch Test</b><small>Area uji sentuhan</small><button class="tool-toggle" data-tool="Touch Test">Buka</button></article>
+      <article><span>⚙</span><b>Refresh Rate</b><small>60 / 90 / 120 Hz jika didukung</small><button class="tool-toggle" data-tool="Refresh Rate">Pengaturan</button></article>
+    </section>
+    <section class="section-head"><div><p class="eyebrow">ACCESS</p><h2>Metode Akses</h2></div></section>
+    <section class="access">
+      <div><b>Shizuku</b><small>Integrasi membutuhkan aplikasi dan izin pengguna.</small><span class="tag">Belum terhubung</span></div>
+      <div><b>ADB / ADB Shell</b><small>Perintah hanya berjalan setelah otorisasi.</small><span class="tag">Belum terhubung</span></div>
+      <div><b>Root</b><small>Fitur root hanya tersedia pada perangkat yang sudah di-root.</small><span class="tag">Tidak terdeteksi</span></div>
+    </section>
+    <section class="notice"><b>Catatan kompatibilitas</b><p>Ini adalah prototipe antarmuka awal. Tombol dan monitor di halaman ini bersifat demo; belum mengubah FPS, refresh rate, suhu, macro, atau pengaturan sistem. Fitur nyata memerlukan pengembangan Android native, izin yang sesuai, dan dukungan perangkat.</p></section>
+    <footer>ikyManager V6.6 · Prototype UI</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
